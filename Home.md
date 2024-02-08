@@ -13,7 +13,7 @@ npx scrapy-ui migrate
 使用下列命令将运行一个 Scrapyd 服务，并且会向该服务上传一个 Scrapy 爬虫项目：
 
 ```bash
-cd example/
+cd dev/
 
 docker compose up
 ```
@@ -21,7 +21,7 @@ docker compose up
 如需重新上传爬虫项目，可使用以下命令：
 
 ```bash
-cd example/
+cd dev/
 
 docker compose up scrapy-deploy
 ```
