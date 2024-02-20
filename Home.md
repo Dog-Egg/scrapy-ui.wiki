@@ -5,7 +5,7 @@
 首次启动该项目前，需要执行以下命令来初始化开发环境数据库：
 
 ```bash
-npx scrapy-ui migrate
+npx db-migrate up
 ```
 
 ### Scrapyd 服务
